@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main()
+{
+    int a;
+    printf("Enter the year:");
+    scanf("%d", &a);
+    if (a % 5 == 0)
+    {
+        printf("leap year !!");
+    }
+    else
+    {
+        printf("Not a leap year !!");
+    }
+
+    return 0;
+}
